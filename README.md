@@ -98,7 +98,7 @@ I also tested whether average user ratings for Action and Sports games were equa
 
 The p-value was approximately **0.0737**, which is above the 0.05 significance level. I therefore failed to reject the null hypothesis and did not find sufficient evidence of a difference in average user ratings between the two genres.
 
-## Conclusion
+## Conclusion:
 
 I found that commercial success in the video game market is influenced by multiple factors rather than a single variable.
 
